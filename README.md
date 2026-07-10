@@ -18,7 +18,7 @@ It evaluates companies' financial performance through profitability, liquidity, 
 
 The dashboard compares the key financial indicators of all three companies over the analyzed period.
 
-![Financial Dashboard](Dashboard.png)
+![Financial Dashboard](Dasboard.png)
 
 ---
 
