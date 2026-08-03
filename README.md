@@ -92,4 +92,4 @@ The dashboard compares the key financial indicators of all three companies over 
 
 HSE University
 
-Marketing and Market Analytics
+
